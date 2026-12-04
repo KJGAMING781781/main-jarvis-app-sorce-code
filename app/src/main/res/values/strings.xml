@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">JARVIS</string>
+
+    <!-- Header & Status -->
+    <string name="brand_jarvis">JARVIS</string>
+    <string name="creator_attribution">Created by Krish Jaiswal</string>
+    <string name="status_idle">Idle</string>
+    <string name="status_listening">Listening</string>
+    <string name="status_thinking">Thinking</string>
+    <string name="status_speaking">Speaking</string>
+    <string name="status_error">Alert</string>
+    <string name="lang_toggle_label">EN / HI</string>
+
+    <!-- Navigation (5 Tabs) -->
+    <string name="nav_home">Home</string>
+    <string name="nav_chat">AI Chat</string>
+    <string name="nav_automation">Automation</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Services & Accessibility -->
+    <string name="fgs_channel_name">JARVIS Voice Monitor</string>
+    <string name="fgs_channel_desc">Persistent notification while JARVIS wake-word listening is active</string>
+    <string name="notification_listener_label">JARVIS Notification Reader</string>
+    <string name="accessibility_service_label">JARVIS UI Automation</string>
+    <string name="accessibility_service_description">Optional user-authorized helper for JARVIS navigation gestures such as Home, Back, and Recents. Never reads passwords or bypasses security.</string>
+
+    <!-- Actions & Inputs -->
+    <string name="speaker_you">Sir</string>
+    <string name="speaker_jarvis">JARVIS</string>
+    <string name="action_run">Run</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="input_placeholder">Ask JARVIS anything…</string>
+    <string name="input_placeholder_hi">जार्विस से कुछ भी पूछें…</string>
+    <string name="send_button">Send</string>
+    <string name="mic_button_desc">Activate voice listening</string>
+    <string name="mic_stop_desc">Stop listening</string>
+    <string name="assist_activity_label">JARVIS Assistant</string>
+    <string name="overlay_open_full_app">Full HUD</string>
+    <string name="overlay_dismiss">Dismiss</string>
+    <string name="overlay_hint">Ask JARVIS anything…</string>
+    <string name="call_screening_label">JARVIS Call Assistant</string>
+    <string name="mic_privacy_active">MIC ON</string>
+</resources>
